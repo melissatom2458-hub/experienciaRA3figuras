@@ -1,31 +1,29 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <meta charset="utf-8">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
     <title>Experiencia RA - 3 Figuras</title>
     <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
     <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
   </head>
+
   <body style="margin: 0; overflow: hidden;">
     <a-scene embedded arjs="sourceType: webcam; debugUIEnabled: false;">
-      
       <!-- Marcador Hiro -->
       <a-marker preset="hiro">
-        
-        <!-- La 1 cubo azul a la izquierda -->
-        <a-box position="-0.5 0.25 0" width="0.4" height="0.4" depth="0.4" color="#4CC3D9"></a-box>
-        
-        <!-- La 2 una esfera rosa al centro (un poco más alta) -->
-        <a-sphere position="0 0.5 0" radius="0.3" color="#EF2D5E"></a-sphere>
-        
-        <!-- La 3 yn cilindro amarillo a la derecha -->
-        <a-cylinder position="0.5 0.25 0" radius="0.2" height="0.5" color="#FFC65D"></a-cylinder>
-        
+        <!-- 1 cubo azul a la izquierda -->
+        <a-box position="-0.25 0.12 0" width="0.22" height="0.22" depth="0.22" color="#4CC3D9"></a-box>
+
+        <!-- 2 esfera rosa al centro -->
+        <a-sphere position="0 0.28 0" radius="0.16" color="#EF2D5E"></a-sphere>
+
+        <!-- 3 cilindro amarillo a la derecha -->
+        <a-cylinder position="0.25 0.14 0" radius="0.11" height="0.28" color="#FFC65D"></a-cylinder>
       </a-marker>
-      
+
       <!-- Camara -->
       <a-entity camera></a-entity>
-      
     </a-scene>
   </body>
 </html>
